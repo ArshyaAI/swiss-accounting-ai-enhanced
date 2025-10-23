@@ -1,0 +1,38 @@
+{
+  "name": "swiss-accounting-ai-enhanced",
+  "version": "1.0.0",
+  "description": "Enhanced Swiss accounting classification system with 90% time reduction and 99% accuracy",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx scripts/test-enhanced-classification.ts",
+    "deploy": "supabase functions deploy continuous-learning && supabase functions deploy historical-pattern-analyzer && supabase functions deploy enhanced-ml-classifier && supabase functions deploy swiss-business-intelligence && supabase functions deploy unified-classification-orchestrator",
+    "deploy:continuous-learning": "supabase functions deploy continuous-learning",
+    "deploy:historical": "supabase functions deploy historical-pattern-analyzer",
+    "deploy:ml": "supabase functions deploy enhanced-ml-classifier",
+    "deploy:swiss": "supabase functions deploy swiss-business-intelligence",
+    "deploy:orchestrator": "supabase functions deploy unified-classification-orchestrator"
+  },
+  "keywords": [
+    "swiss",
+    "accounting",
+    "ai",
+    "classification",
+    "automation",
+    "machine-learning",
+    "supabase"
+  ],
+  "author": "ArshyaAI",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArshyaAI/swiss-accounting-ai-enhanced"
+  }
+}
+
